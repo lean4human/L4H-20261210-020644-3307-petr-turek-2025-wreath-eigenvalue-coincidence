@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-020644-3307-petr-turek-2025-wreath-eigenvalue-coincidence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a permutation $\\pi$ of $\\mathbb{Z}/n\\mathbb{Z}$, form the family of $k$-sets $\\{\\{\\pi(ik+1),\\ldots,\\pi(ik+k)\\}\\mid i\\in\\mathbb{Z}/n\\mathbb{Z}\\}$. An $(n,k)$-wreath is a family obtained in this way. The rows and columns of the wreath matrix $M(n,k)$ are indexed by these wreaths, with entry $M_{F,F'}=|F\\cap F'|$.\n\nFor every admissible $n,k$, are the indexed eigenvalues $\\lambda_1,\\ldots,\\lambda_k$ of $M(n,k)$ from Theorem 1.5 pairwise distinct? That is, does $\\lambda_\\ell\\ne\\lambda_{\\ell'}$ hold whenever $1\\le\\ell,\\ell'\\le k$ and $\\ell\\ne\\ell'$?",
+          "title": "Petr–Turek Question 5.5 on distinct wreath matrix eigenvalues",
+          "value": "When two indexed components have the same eigenvalue, their dimensions contribute to the same spectral multiplicity. The question asks whether this can happen among the positive indexed values."
+        },
+        "zh": {
+          "statement": "给定 $\\mathbb{Z}/n\\mathbb{Z}$ 的一个置换 $\\pi$，取由 $k$ 元子集组成的集合族 $\\{\\{\\pi(ik+1),\\ldots,\\pi(ik+k)\\}\\mid i\\in\\mathbb{Z}/n\\mathbb{Z}\\}$。这样得到的每个集合族称为一个 $(n,k)$-花环。花环矩阵 $M(n,k)$ 的行列由这些花环编号，其条目为 $M_{F,F'}=|F\\cap F'|$。\n\n对每组满足条件的 $n,k$，定理 1.5 给出的 $M(n,k)$ 带指标特征值 $\\lambda_1,\\ldots,\\lambda_k$ 是否两两不同？也就是，若 $1\\le\\ell,\\ell'\\le k$ 且 $\\ell\\ne\\ell'$，是否必有 $\\lambda_\\ell\\ne\\lambda_{\\ell'}$？",
+          "title": "Petr 与 Turek 关于花环矩阵特征值是否两两不同的问题 5.5",
+          "value": "若两个按指标区分的分量有相同的特征值，其维数都计入该特征值的重数。本题问正特征值中是否会出现这种重合。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jan Petr",
+          "Pavel Turek"
+        ],
+        "locator": "arXiv:2501.07269v2, Question 5.5, concluding remarks, printed and PDF p. 16.",
+        "path": "README.md",
+        "prior_credit": "Petr and Turek give the indexed spectrum in Theorem 1.5 and the general counting formula in Lemma 4.2. TrureTuring refutes the coprime restriction with a coincidence at (n,k) = (14,5). That pair also lies in the parameter range of the full question.",
+        "revision": "27986d7cab61e790d374321da57465a8cf631807",
+        "sha256": "ae6e0259ff6f39ba353536a0edebe563da83e846c82c017dae9905234d8b217d"
+      },
+      "state": "preparing",
+      "target_digest": "c668f9d853d010ffaaa5750d432e64acaa4e6f6418a174ec69f6c997c8ec0af8"
+    }
+  }
 }
