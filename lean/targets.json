@@ -24,6 +24,30 @@
           "value": "若两个按指标区分的分量有相同的特征值，其维数都计入该特征值的重数。本题问正特征值中是否会出现这种重合。"
         }
       },
+      "review": {
+        "boundary_cases": "The bound is strict at half the residue count. The positive index range begins at one and block size one yields no distinct-index pair. The domain covers both divisibility cases.",
+        "correspondence": {
+          "conclusion": "For each admissible parameter pair, two distinct indices in the range give different values.",
+          "correspondence": "Shifting the outer index gives the same cyclic wreath family. The conditions selecting each value formula match the corresponding ranges and formulas in the source.",
+          "definitions": "The source defines wreaths as cyclic families of blocks. Lean represents the indexed matrix eigenvalues with the leading-value formula, coprime formula, and general coefficient formula.",
+          "hypotheses": "Both parameters are positive and the block size is strictly less than half the residue count. The two indices lie in the same closed interval and are distinct.",
+          "reviewer": "site-review-BdwK9wonzrwf33a6GgRfjKqM-mBmDJ-7j5SumktHvEE",
+          "scope": "The proposition covers the full Question 5.5. The paper supplies the spectral identification for the formulas used by Lean.",
+          "source_statement": "Question 5.5 on page sixteen asks whether all the positive indexed eigenvalues of Theorem 1.5 are distinct."
+        },
+        "dependencies": "The source definitions appear on the first two pages. Theorem 1.5 specifies the indexed values and Lemma 4.2 supplies the general higher-index sum.",
+        "domains": "Natural numbers represent parameters, indices, and counts. A finite residue type represents the cyclic ground set and the formulas use rational arithmetic.",
+        "evidence": {
+          "audit_sha256": "c0345300abd387d22f9625a88b5caab8f79b2650b24c55f5207fbabdb24d0bb8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5f76f3314a453834d55bf07460368f0b3feb7c7124b447bd6d7bd9402bbee003"
+        },
+        "nonvacuity": "Fourteen residues with block size five admit the distinct indices three and five. Six residues with block size two admit the noncoprime higher-index branch.",
+        "preparer": "site-publication-27986d7cab61e790d374321da57465a8cf631807",
+        "reviewer": "site-review-BdwK9wonzrwf33a6GgRfjKqM-mBmDJ-7j5SumktHvEE",
+        "source_sha256": "ae6e0259ff6f39ba353536a0edebe563da83e846c82c017dae9905234d8b217d",
+        "target_digest": "c668f9d853d010ffaaa5750d432e64acaa4e6f6418a174ec69f6c997c8ec0af8"
+      },
       "source": {
         "authors": [
           "Jan Petr",
@@ -35,7 +59,7 @@
         "revision": "27986d7cab61e790d374321da57465a8cf631807",
         "sha256": "ae6e0259ff6f39ba353536a0edebe563da83e846c82c017dae9905234d8b217d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "c668f9d853d010ffaaa5750d432e64acaa4e6f6418a174ec69f6c997c8ec0af8"
     }
   }
