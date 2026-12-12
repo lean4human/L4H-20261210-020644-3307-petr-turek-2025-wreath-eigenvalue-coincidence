@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Equality at twice the block size is outside the domain. Block size one is allowed from three residues onward.",
+      "clause": "parameters",
+      "conclusion": "The indexed comparison is required for every parameter pair admitted by Theorem 1.5.",
+      "definitions": "The first parameter counts residue classes and the second is the size of each block.",
+      "dependencies": "The domain uses natural inequalities and the parameter range printed in Theorem 1.5.",
+      "hypotheses": "Positivity of the block size and the strict inequality imply positivity of the residue count.",
+      "nonvacuity": "Five residues with block size two and six residues with block size two both satisfy the bounds.",
+      "quantifiers": "Both natural parameters are universally quantified before their admissibility conditions.",
+      "scope_and_credit": "Theorem 1.5 supplies the complete range for Jan Petr and Pavel Turek’s Question 5.5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Repeated starts yield a single block in the outer finite set. Remainders model the cyclic wraparound.",
+      "clause": "wreath-family",
+      "conclusion": "Shifting the paper’s outer index by one gives the same family. The matrix entry counts the common blocks of the two wreaths.",
+      "definitions": "The inner finite set image forms each block and the outer image gives the distinct blocks of the wreath.",
+      "dependencies": "The published matrix is indexed by these families. Its spectrum is represented in Lean by the published formulas.",
+      "hypotheses": "The block size is positive and smaller than the residue count, so each block uses distinct cyclic positions.",
+      "nonvacuity": "The identity permutation yields a wreath for every admissible pair, including parameters with a common divisor.",
+      "quantifiers": "For each admissible pair the construction uses every cyclic starting index, for each permutation of the residues.",
+      "scope_and_credit": "The definitions of a wreath and of the intersection entries are in Petr and Turek’s first two pages.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Block size one selects the dividing case. A nondividing block size selects the greatest common divisor formula.",
+      "clause": "index-one",
+      "conclusion": "Both branches of the indexed value function use the leading value of Theorem 1.5 at index one.",
+      "definitions": "The target uses the two rational factorial quotients with the subset size and the greatest common divisor.",
+      "dependencies": "Theorem 1.5 and Lemma 2.3 give the leading value, using rational arithmetic here to express the quotients.",
+      "hypotheses": "The parameter bounds ensure the factorial arguments are valid and the displayed denominators are positive.",
+      "nonvacuity": "Six residues with block size two use the former case. Five residues with block size two use the latter.",
+      "quantifiers": "The value at index one is defined at every admissible parameter pair and in both divisibility cases.",
+      "scope_and_credit": "Petr and Turek compute the leading value, one of the positive indices compared by their question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The sum includes both endpoints and uses factorial of zero when the summation index reaches the block size.",
+      "clause": "higher-coprime",
+      "conclusion": "This branch assigns every higher indexed value by the coprime expression of Theorem 1.5 and Corollary 4.6.",
+      "definitions": "The three terms preserve the alternating signs, rational halves, factorials, and binomial factors of the published formula.",
+      "dependencies": "The paper uses Corollary 4.6 in its proof of Theorem 1.5. The definitions specialize to the fixed Trureturing claim.",
+      "hypotheses": "The strict half-range and the index bounds keep the factorial arguments and alternating exponents in the natural range.",
+      "nonvacuity": "Fourteen residues with block size five admit distinct indices three and five in the coprime range.",
+      "quantifiers": "For each admissible coprime pair and higher index, the finite sum ranges from zero through that index.",
+      "scope_and_credit": "Petr and Turek supply the formula. Trureturing uses its coprime case to find a collision.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the lower summation endpoint the two chosen sets are disjoint. At the upper endpoint the shifted block contains the initial interval.",
+      "clause": "higher-noncoprime",
+      "conclusion": "The alternating sum with binomial weights is the eigenvalue formula of Lemma 4.2.",
+      "definitions": "The coefficient counts wreaths containing the shifted block together with a block of that wreath containing the initial interval.",
+      "dependencies": "The two vector coordinates are a block-membership indicator and a block count. Their inner product is the pair count stated at the start of the Proposition 4.3 proof.",
+      "hypotheses": "The eigenvalue index is at least two and at most the block size. The strict half-range keeps the chosen intervals within the residue representatives.",
+      "nonvacuity": "Six residues with block size two give a divisible case. Ten residues with block size four give a nondividing noncoprime case.",
+      "quantifiers": "For each admissible noncoprime pair and higher index, coefficients are counted for every summation index from zero through the eigenvalue index.",
+      "scope_and_credit": "The general coefficient formula is due to Petr and Turek and supplies the noncoprime part of the original question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is outside the compared range. Block size one supplies only one index, so there are no distinct indices to compare.",
+      "clause": "pairwise-inequality",
+      "conclusion": "The positive proposition asserts that distinct indices within the same admissible pair give different values.",
+      "definitions": "The comparison uses the rational values of the indicated positive spectral components of the wreath matrix.",
+      "dependencies": "The paper identifies the formulas with the matrix spectrum and explains that indexed multiplicities add when two values coincide.",
+      "hypotheses": "Both indices belong to the stated interval, and their distinctness is the premise of the implication.",
+      "nonvacuity": "The pair with fourteen residues and block size five admits distinct indices three and five in the range.",
+      "quantifiers": "For each admissible pair the two indices are universally quantified over the closed interval from one through the block size.",
+      "scope_and_credit": "Jan Petr and Pavel Turek posed the universal question. Trureturing gives a counterexample in the coprime range, which suffices for its full negation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5f76f3314a453834d55bf07460368f0b3feb7c7124b447bd6d7bd9402bbee003",
+  "repository": "lean4human/L4H-20261210-020644-3307-petr-turek-2025-wreath-eigenvalue-coincidence",
+  "reviewer_operation": "site-review-BdwK9wonzrwf33a6GgRfjKqM-mBmDJ-7j5SumktHvEE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Question 5.5 refers to all positive indices of Theorem 1.5 across its full strict half-range. The clauses account for the parameters, cyclic wreaths, the leading value, both higher-index branches, and the universal comparison of distinct indices. The coefficients used for general parameters agree with Lemma 4.2 through the block-count interpretation in the paper.",
+  "source_digest": "ae6e0259ff6f39ba353536a0edebe563da83e846c82c017dae9905234d8b217d",
+  "target_id": "proposition"
+}
